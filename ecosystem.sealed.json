@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-container-security-baseline",
+  "iv": "D-BtIP3ZU6D_0pJA",
+  "authTag": "t8a1YDKWNbKyFTUfDlMYfQ",
+  "ciphertext": "CLwl0hanw4Qnt4YEYCCF3xH8K5XvI0X1SG0KB_bJsiMGftg5UL1ZhQkxCT1nB_VTLFm-7NqS1gcwGfcT8GfR7qIFDnl_vdoMIez3gWnUJT70yLKG17xu-eMzGGy5ko9AeJM3yRx79goDTai0-NMdvYrItYSkkerJOMcQrNq3jSt7KbJDNnkPRFTitGAOx0onXza139BCoVHhPfkT-LooJKnp9SseGdaGZurlyv6UwgsX3gMLPUcTKCR_G9t3nOhe6eJNEL70ZbZ4BZEfCUoTK0yX7Tm3OtrP16PrqTvK4BJ4g6hbZNQkYtHnDO79Z8WV4ayFxj28IjNcFYDgqoWTaFUj7Y9uSZFbLUs9VDZSS7eMlyqTGLCFiUZJgw1NicNdE8j4S39cP7UMsigKyw0_z6jZyUmb94ou8ysuouPlr5oDJ7DvROy_UBPbqMvx3IHguU8KPWBP2FVzcb2lyLojyPxxmn5uCKRQ9PF0jCzn7RsrEFIOCa-qpbFcsEhczNPsPeo1kT-7Fcw3RrzXAhfuIPGZxqoth7ymFJnmqabBQ23nXXhqiA9cg78Xib6QAhWQGfZkpo6cz-aUHjldBv1Q2RPmxgks1XlQBH3Lh3djcPWbAZ_1O_8HHaC0Xrx9wef5WgB6JX6VwvsAsiQij_8Q7vn1FXhQe3vDi8NLXcdZSMOgxBY5OdYKRhyM8bsFqbqdEcTs-c-cWPQ5b2-Zvu08_Juy2UL-vX-t-WFLEIPpUH4cptwxylIRnx1QRxk4qkdG-IwZLn1zRcHynW2rrbViL1tccw",
+  "encryptedAt": "2026-12-11T05:52:43.507Z"
+}
