@@ -1,5 +1,5 @@
 {
-  "name": "eco-container-security-baseline",
+  "name": "@eco/container-security-baseline",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
